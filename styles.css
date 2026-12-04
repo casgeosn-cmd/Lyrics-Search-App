@@ -22,7 +22,7 @@ button:focus {
 }
 
 header {
-    /* background-image: tbd */
+    background-image: url("background-image/bg.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -31,7 +31,7 @@ header {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 100px 0;
+    padding: 120px 0;
     position: relative;
     /* descendents will be positioned using absolute later  */
 }
@@ -70,11 +70,12 @@ form input {
     width: 100%;
 }
 
+
 form button {
     position: absolute;
     top: 2px;
     right: 2px;
-    background-color: #e056fd;
+    background-color: #565efd;
     border: 0;
     border-radius: 50px;
     color: #fff;
@@ -88,6 +89,10 @@ form button {
     border-radius: 10px;
     color: #fff;
     padding: 4px 10px;
+}
+
+form button:hover {
+    background-color: rgba(103, 173, 208, 0.933)
 }
 
 ul.songs {
